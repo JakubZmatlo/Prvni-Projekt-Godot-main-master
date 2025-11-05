@@ -1,0 +1,9 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1762344966
+adventurer_sprite_sheet_v1.1.png::CompressedTexture2D::3657807046671159073::1762343067::1762343067::1::::<><><>0<>0<>abff4ab15baab2ef76e11cbb627c04f7<>res://.godot/imported/adventurer_sprite_sheet_v1.1.png-c5b02cbfb5ae5fe75088a93176b7eca2.ctex::
+battleback1.png::CompressedTexture2D::1289535920760259291::1762344966::1762345020::1::::<><><>0<>0<>e2f8fa0df4f9919207ce936bb4c12056<>res://.godot/imported/battleback1.png-b20229549d21ba0915c069565e41b38a.ctex::
+icon.svg::CompressedTexture2D::3996137011376439985::1762343067::1762343067::1::::<><><>0<>0<>38c82792d01667a7594c0783a2ecfb56<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+player.gd::GDScript::8585946043739656444::1762344681::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.tscn::PackedScene::4378741660115760076::1762344681::0::1::::<><><>0<>0<><>::uid://bsd4svcxtkro8::::res://adventurer_sprite_sheet_v1.1.png
+Tileset.png::CompressedTexture2D::1659738954707096725::1762343067::1762343067::1::::<><><>0<>0<>4c8ab8f409a417bc438b900f58eef5e0<>res://.godot/imported/Tileset.png-8b57c3b721721080420dc0358d85e828.ctex::
+world.tscn::PackedScene::7556328756941024922::1762343067::0::1::::<><><>0<>0<><>::uid://b3ndiaefoiqga::::res://player.tscn<>uid://duldjod8pwjgm::::res://player.gd<>uid://xv8wm0xsndgv::::res://Tileset.png
